@@ -5,7 +5,7 @@
 
 The six project editions below have been published. Their final `main` heads were read back and matched the reviewed commits. All **six research-validation workflows** and **six GitHub Pages deployment workflows** completed successfully for those exact commits.
 
-The executable project suites passed **90 automated test cases**. The research-notes project additionally passed its static-page synchronization and saved-evidence arithmetic checks. These results accompany the [100 findings and fixes](AUDIT_100.md); they do not establish live forecast skill or universal browser compatibility.
+The executable project suites passed **90 automated test cases**. The research-notes project additionally passed its static-page synchronization and saved-evidence arithmetic checks. These results accompany the [100 findings and fixes](audit-findings.json); they do not establish live forecast skill or universal browser compatibility.
 
 ## Published editions
 
@@ -112,5 +112,5 @@ These checks cover representative desktop flows. They are not a cross-browser, m
 
 **Hashes establish preservation, not external truth.** Matching a frozen file proves that this review did not silently alter that artifact. It does not independently validate every upstream measurement, source extraction, economic interpretation or redistribution right. API staged publication also remains subject to the documented filesystem and two-rename deployment limits.
 
-See the [complete findings](AUDIT_100.md), [machine-readable findings](audit-findings.json), and each project's `VALIDATION.md` and source notes for the exact changes and their evidence.
+See the [complete findings in JSON](audit-findings.json) and each project's `VALIDATION.md` and source notes for the exact changes and their evidence.
 
