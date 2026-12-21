@@ -2,6 +2,14 @@
 
 I study how weather changes the amount of gas in U.S. storage, how Henry Hub prices differ by delivery month, and what those differences mean for an industrial gas buyer.
 
+## Project · Henry Hub History
+
+How can a bigger gas withdrawal than forecast still leave a growing surplus? On 17 December 2026, the EIA reported a draw of **55 billion cubic feet**. That beat the [43 Bcf forecast](https://www.investing.com/economic-calendar/natural-gas-storage-386) but fell 50 Bcf short of the [five-year average](https://www.nasdaq.com/articles/nat-gas-prices-plummet-abundant-supplies-and-warm-us-temps).
+
+I built Henry Hub History to put daily highs and lows alongside market reports, weather and storage data. Explore **9,222 sessions across 1,916 weeks** from April 1990 through 18 December 2026. Select a trading day to see which explanations have a dated source and which are background observations.
+
+[Explore Henry Hub History](https://neurax-jb.github.io/Henry-Hub-Futures-Curve-Explorer-How-the-Natural-Gas-Market-prices-winter/lab/henry-hub-history/) · [View the code and data checks](https://github.com/NeuraX-JB/Henry-Hub-Futures-Curve-Explorer-How-the-Natural-Gas-Market-prices-winter/tree/main/lab/henry-hub-history)
+
 ## Project · Natural Gas Pattern Lab
 
 What happened to Henry Hub the last time the same conditions appeared? I built the Pattern Lab to find those dates and compare what followed. On seven dates, U.S. gas storage was below its five-year average, forecast heating degree days rose and forecast cooling degree days held steady. Five spot-price observations later, Henry Hub was higher in four cases and lower in three.
